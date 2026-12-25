@@ -1,0 +1,1 @@
+module.exports={content:['./src/**/*.{js,jsx}','./index.html'],theme:{extend:{fontFamily:{display:['"Bricolage Grotesque"','sans-serif'],sans:['Figtree','sans-serif'],mono:['"JetBrains Mono"','monospace'],port:['"Big Shoulders Display"','sans-serif'],arch:['Archivo','sans-serif']}}}}

@@ -1,0 +1,21 @@
+@font-face{font-family:'Bricolage Grotesque';font-weight:500;font-display:swap;src:url('../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-500-normal.woff2') format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-display:swap;src:url('../node_modules/@fontsource/bricolage-grotesque/files/bricolage-grotesque-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Figtree';font-weight:400;font-display:swap;src:url('../node_modules/@fontsource/figtree/files/figtree-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Figtree';font-weight:600;font-display:swap;src:url('../node_modules/@fontsource/figtree/files/figtree-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:400;font-display:swap;src:url('../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:700;font-display:swap;src:url('../node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2') format('woff2')}
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:70px;color-scheme:dark}
+body{@apply bg-[#0e0a1f] text-[#f1edff] font-sans overflow-x-hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3{@apply font-display;text-wrap:balance;font-optical-sizing:auto}
+@layer components{
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold bg-white/[.04] ring-1 ring-inset ring-white/15 transition hover:ring-violet-400 hover:bg-violet-500/15 active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300}
+.hot{@apply bg-gradient-to-r from-violet-600 to-fuchsia-600 ring-white/25 shadow-[0_8px_30px_-8px_#c247c4]}
+.on{@apply bg-violet-400 text-[#140d2a] ring-violet-300 hover:bg-violet-300}
+.panel{@apply rounded-2xl bg-gradient-to-b from-white/[.06] to-white/[.02] ring-1 ring-inset ring-white/10}
+.h2{@apply text-4xl md:text-5xl font-extrabold tracking-tight}
+.lead{@apply mt-3 mb-9 max-w-[62ch] text-[#aaa0cc] leading-relaxed}
+}
+@keyframes flow{to{background-position:200% 0}}
+.flow{background:linear-gradient(90deg,#2e2552 0 40%,#4fe3b5 50%,#2e2552 60% 100%);background-size:200% 100%;animation:flow 2.4s linear infinite reverse}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
